@@ -8,6 +8,11 @@ on:
 jobs:
   renovate:
     runs-on: ubuntu-latest
+    
+    permissions:
+      contents: write
+      pull-requests: write
+      
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -16,8 +21,4 @@ jobs:
         uses: renovatebot/github-action@v40.2.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-
-    permissions:
-      contents: write
-      pull-requests: write
 
