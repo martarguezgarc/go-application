@@ -16,7 +16,8 @@ jobs:
       issues: write
 
     env:
-      LOG_LEVEL: debu
+      LOG_LEVEL: debug
+      RENOVATE_AUTODISCOVER: true
       
     steps:
       - name: Checkout repository
@@ -26,4 +27,3 @@ jobs:
         uses: renovatebot/github-action@v40.2.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          repository: ${{ github.repository }}
