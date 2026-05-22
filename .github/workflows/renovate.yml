@@ -16,3 +16,8 @@ jobs:
         uses: renovatebot/github-action@v40.2.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+
+    permissions:
+      contents: write
+      pull-requests: write
+
