@@ -1,8 +1,6 @@
 name: Renovate
 
 on:
-  schedule:
-    - cron: "0 0 * * *"  # cada día a las 00:00 UTC --> 02:00 de la madrugada en España
   workflow_dispatch: 
 
 jobs:
