@@ -1,6 +1,6 @@
 {
-  "extends": ["config:base"],
+  "extends": ["config:recommended"],
   "enabledManagers": ["github-actions"],
   "automerge": false,
-  "schedule": ["after 10pm and before 5am"]
+  "schedule": ["after 10pm",  "before 5am"]
 }
